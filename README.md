@@ -32,7 +32,7 @@ Worked with Aggie Sports Analytics on a UC Davis Football platform that brings m
 
 ### [PRISM · Technology for local businesses](https://prism-75v.pages.dev)
 
-A founding-stage technology venture focused on understanding how a local business operates and building one useful improvement around the people doing the work. I have built the public website, visual identity and a five-step browser-based discovery tool that turns an initial idea into an editable, downloadable brief. The first pilot remains in planning, so prior project results are not presented as PRISM client outcomes.
+I run PRISM, an independent technology consulting practice for local businesses. I reach out to owners, work directly with the people doing the job, and use AI-assisted prototyping to build software around their requirements. The work spans dispatch planning for a 20-truck fleet, sales targets and net profit for a pomegranate farm, and automated sales and purchase tracking for a pizza truck.
 
 [**Visit PRISM →**](https://prism-75v.pages.dev) · [Progress case study](https://yuvrajriyar.vercel.app/projects/prism)
 
@@ -40,7 +40,7 @@ A founding-stage technology venture focused on understanding how a local busines
 
 ### [Dispatch Command Centre](https://yuvrajriyar.vercel.app/projects/dispatch-command-centre)
 
-During my internship at **Soaring Eagle Roadlines**, I used an AI-assisted development workflow to build a Python and Streamlit dispatch application that consolidated ETAs, empty dates, and backhaul priorities across a 20-truck fleet. In my own use, it reduced routine tracking time by an estimated 50% and supported more focused daily reviews.
+The PRISM dispatch tool brings delivery ETAs, truck availability and return-load priorities into one view for dispatchers managing a 20-truck fleet.
 
 **Python · Streamlit · SQLite · pandas**
 
@@ -50,13 +50,17 @@ A collaborative R project examining historical injury patterns across more than 
 
 **R · tidyverse · randomForest · XGBoost · pROC**
 
+## Data & financial analysis
+
+At Soaring Eagle Roadlines, I compared revenue, gross profit, fuel costs and transportation expenses by route. The owner and dispatchers used my weekly Excel dashboards to decide which routes to pursue or avoid. Twice-daily freight reviews and broker follow-ups helped me reconcile the numbers behind those decisions.
+
 ## Toolkit
 
-Python, SQL, R, PostgreSQL, SQLite, Excel, Power BI, Tableau, Alteryx, pandas, scikit-learn, XGBoost, Streamlit, React, Supabase, Docker, Git and GitHub.
+Python, SQL, R, PostgreSQL, SQLite, Excel, Power BI, Tableau, pandas, scikit-learn, XGBoost, Streamlit, React, Supabase, Docker, Git and GitHub.
 
 ## AI and automation
 
-I use Claude, ChatGPT, Codex and Cursor for research, implementation, debugging and documentation. I verify logic through source reconciliation, data-quality checks, tests and review of the final product. EstateFlow’s handbook documents the workflow, my decisions and the evidence behind the release.
+I use generative AI for research, implementation, debugging and documentation. I verify logic through source reconciliation, data-quality checks, tests and review of the final product. EstateFlow’s handbook documents the workflow, my decisions and the evidence behind the release.
 
 [Current résumé](https://yuvrajriyar.vercel.app/Yuvraj-Riyar-Resume.pdf)
 
