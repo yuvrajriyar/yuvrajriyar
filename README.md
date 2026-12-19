@@ -25,6 +25,12 @@ Where are rents outpacing home values? I built a Python and PostgreSQL pipeline 
 - **[ChronoRoute](https://github.com/yuvrajriyar/ChronoRoute-Showcase)** · How much later would you arrive to save half an hour of driving? [Compare departures](https://yuvrajriyar.vercel.app/projects/chronoroute) with illustrative data.
 - **[Pizza Command Centre](https://github.com/yuvrajriyar/Pizza-Command-Centre-Showcase)** · My weekend pizza experiments became a planner for dough, shopping and baking. [Try shifting the schedule](https://yuvrajriyar.vercel.app/projects/pizza-command-centre).
 
+## What I’m testing next
+
+- **EstateFlow:** Compare forecast errors across markets and time horizons against a simple baseline.
+- **ChronoRoute:** Compare estimates with recorded trips and measure how often arrival windows hold up.
+- **Pizza Command Centre:** Run full bakes from a phone, logging actual proof times and checking how the schedule adapts when a step runs late.
+
 ## How I work
 
 At Soaring Eagle Roadlines, my weekly Excel reports helped the owner and dispatchers decide which routes to target or avoid. I bring that same focus to software: agree on the decision first, then test the numbers behind it.
